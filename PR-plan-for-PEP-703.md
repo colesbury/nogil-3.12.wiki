@@ -55,7 +55,7 @@ I'd expect to maintain some patches on top of mimalloc for at least some time wh
 - [`967fe31473`](https://github.com/colesbury/nogil-3.12/commit/967fe31473) gc: Traverese mimalloc heaps to find all objects.
 - [`2864b6b36e`](https://github.com/colesbury/nogil-3.12/commit/2864b6b36e) gc: implement stop-the-world GC
 
-It might be possible to break the GC commits up further for easier review.
+It might be possible to break the GC commits up further for easier review, i.e. to make the changes piecemeal in ~3 PRs.
 
 
 ### Step 4.1: Make things thread-safe 

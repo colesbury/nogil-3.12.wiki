@@ -1,3 +1,7 @@
+## PEP 703 Integration
+
+The integration upstream into CPython is being tracked in https://github.com/python/cpython/issues/108219.
+
 ## PR plan for PEP 703
 
 The general approach to integrating these changes is to first add the build configuration and set up the CI for the `--disable-gil` builds, add new functionality, fix up core data structures (dict, list), fix issues in other modules, and finally disable the GIL by default. 
